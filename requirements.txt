@@ -11,6 +11,7 @@ opencv-python==4.10.0.84
 matplotlib
 
 streamlit==1.32.0
+pyarrow==15.0.2
 ultralytics==8.4.236
 
 # PyTorch CPU-only for Streamlit Cloud
