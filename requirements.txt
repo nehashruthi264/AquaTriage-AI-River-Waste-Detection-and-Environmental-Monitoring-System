@@ -13,7 +13,7 @@ matplotlib
 streamlit==1.32.0
 ultralytics==8.4.236
 
-# PyTorch with CUDA 12.6
---extra-index-url https://download.pytorch.org/whl/cu126
+# PyTorch CPU-only for Streamlit Cloud
+--extra-index-url https://download.pytorch.org/whl/cpu
 torch==2.6.0
 torchvision==0.21.0
