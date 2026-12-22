@@ -1,0 +1,5 @@
+Component,Model,Metric,Value
+Traditional ML,Random Forest,Macro F1,0.6463184477187568
+Traditional ML,Support Vector Machine,Macro F1,0.5694191472871702
+YOLO object detection,YOLOv8n,mAP50,0.28567404613612063
+YOLO object detection,YOLOv8n,mAP50-95,0.08817310131076629

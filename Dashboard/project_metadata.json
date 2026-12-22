@@ -1,0 +1,44 @@
+{
+    "project": "AquaTriage AI",
+    "classes": [
+        "floating_waste",
+        "river_vegetation"
+    ],
+    "dataset_yaml": "C:\\Users\\welcome\\aiml_anudip\\sprint_2\\Floating Waste and River Vegetation Dataset\\Floating Waste and River Vegetation Dataset\\data.yaml",
+    "dataset_root": "C:\\Users\\welcome\\aiml_anudip\\sprint_2\\Floating Waste and River Vegetation Dataset\\Floating Waste and River Vegetation Dataset",
+    "dataset_splits": {
+        "train": {
+            "images": 1104,
+            "labels": 1104,
+            "image_folder_exists": true,
+            "label_folder_exists": true
+        },
+        "val": {
+            "images": 315,
+            "labels": 315,
+            "image_folder_exists": true,
+            "label_folder_exists": true
+        },
+        "test": {
+            "images": 158,
+            "labels": 158,
+            "image_folder_exists": true,
+            "label_folder_exists": true
+        }
+    },
+    "yolo_best_weights": "C:\\Users\\welcome\\aiml_anudip\\sprint_2\\Outputs\\yolo_runs\\aquatriage_yolov8n_full_gpu\\weights\\best.pt",
+    "environment_documents": [
+        "CPBR_INDIA.pdf",
+        "marine_litter_monitoring2_EN.pdf",
+        "MPRL.pdf"
+    ],
+    "metadata_file": "C:\\Users\\welcome\\aiml_anudip\\sprint_2\\Floating Waste and River Vegetation Dataset\\Floating Waste and River Vegetation Dataset\\rename_manifest.csv",
+    "nlp_chunks": 759,
+    "notes": [
+        "The detector identifies visible floating waste and river vegetation.",
+        "Image-derived object-count proxy classes are not pollution severity measurements.",
+        "The system does not measure chemical water quality.",
+        "Environmental PDFs are an optional NLP search corpus and are not YOLO training inputs.",
+        "Report only metrics produced by actual model runs."
+    ]
+}
