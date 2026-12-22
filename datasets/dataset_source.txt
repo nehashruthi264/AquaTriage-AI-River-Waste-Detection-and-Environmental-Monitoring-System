@@ -1,0 +1,52 @@
+
+DATASET SOURCE INFORMATION
+===========================
+
+Dataset Name:
+Floating Waste and Aquatic Vegetation Image Dataset from Turbid Rivers
+
+Repository:
+Mendeley Data
+
+Dataset Version:
+Version 2
+
+Dataset URL:
+https://data.mendeley.com/datasets/j26w4m645z/2
+
+DOI:
+https://doi.org/10.17632/j26w4m645z.2
+
+Dataset Size:
+Approximately 1.64 GB
+
+Total Images:
+1,577
+
+Object Classes:
+1. floating_waste
+2. river_vegetation
+
+Dataset Distribution:
+Training: 1,104 images
+Validation: 315 images
+Testing: 158 images
+
+Total Annotated Objects:
+5,792
+
+Annotation Format:
+YOLO Bounding Box Format
+
+Licence:
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Citation:
+Radam, I. F., et al. (2026).
+Floating Waste and Aquatic Vegetation Image Dataset from Turbid Rivers.
+Mendeley Data, Version 2.
+DOI: 10.17632/j26w4m645z.2
+
+Project Usage:
+AquaTriage AI – AI-Based River Waste Detection
+and Environmental Monitoring System.
