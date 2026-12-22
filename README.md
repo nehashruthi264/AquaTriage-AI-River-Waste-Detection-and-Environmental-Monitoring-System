@@ -59,6 +59,7 @@ The dataset is organised into training, validation and testing folders with YOLO
 | Data Processing | NumPy, Pandas |
 | Visualisation | Matplotlib |
 | Dashboard | Streamlit |
+| Deployment Platform | Streamlit Community Cloud |
 | Development Tools | VS Code, Anaconda |
 
 **Development Environment:** Windows 11, PyTorch 2.6.0+cu126, Ultralytics 8.4.236 and NVIDIA GeForce RTX 3050 Laptop GPU (4 GB).
@@ -163,6 +164,17 @@ The NLP component provides searchable environmental information using three refe
 
 The NLP module retrieves passages based on textual similarity. It does not independently verify facts or generate answers.
 
+## Live Demo
+
+The AquaTriage AI dashboard is deployed using Streamlit Community Cloud.
+
+**Access the application:** [AquaTriage AI – Live Dashboard](https://aquatriage-ai.streamlit.app/)
+
+The application supports image-based waste detection, detection result visualisation, environmental document search and project information.
+
+**Deployment:** Streamlit Community Cloud  
+**Inference Environment:** CPU-based cloud execution
+
 ## Dashboard Preview
 
 The Streamlit dashboard integrates the main project components into a user-friendly interface.
@@ -247,7 +259,10 @@ Sprint 2 AquaTriage AI/
 ├── Documents/
 │   └── AquaTriage_AI_Presentation.pdf
 │
+├── .gitignore
+├── .gitattibutes
 ├── requirements.txt
+├── packages.txt
 └── README.md
 ```
 
@@ -270,7 +285,13 @@ Install the project dependencies from the root directory:
 python -m pip install -r requirements.txt
 ```
 
-The training environment used PyTorch with CUDA 12.6. GPU acceleration requires a compatible NVIDIA GPU and driver.
+The root-level requirements.txt is configured with CPU-only PyTorch for cloud deployment. The model was trained locally using PyTorch 2.6.0 with CUDA 12.6 and an NVIDIA GPU. GPU-based retraining requires a compatible CUDA-enabled PyTorch installation, NVIDIA GPU and driver.
+
+**Note:** The root requirements.txt is configured for
+CPU-based Streamlit Cloud deployment and inference.
+The local model training environment used PyTorch 2.6.0
+with CUDA 12.6. GPU training requires a compatible
+CUDA-enabled PyTorch installation.
 
 ### 3. Run the Streamlit Dashboard
 
