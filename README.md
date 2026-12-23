@@ -163,6 +163,26 @@ The NLP component provides searchable environmental information using three refe
 
 The NLP module retrieves passages based on textual similarity. It does not independently verify facts or generate answers.
 
+
+## Live Deployment
+
+AquaTriage AI is deployed using **Streamlit Community Cloud**, allowing users to access and interact with the environmental monitoring dashboard directly through a web browser.
+
+**Access the Live Application:** [AquaTriage AI – Live Dashboard](https://aquatriage-ai.streamlit.app/)
+
+The deployed application provides the following functionalities:
+
+- **Image Detection:** Upload river images to detect and locate floating waste and river vegetation using the trained YOLOv8n model.
+- **Detection Results:** View annotated images, detected object classes and confidence scores.
+- **Environmental Document Search:** Retrieve relevant information from environmental reference documents using TF-IDF vectorization and cosine similarity.
+- **Project Information:** Explore the project overview, technologies, system modules and evaluation results.
+
+**Deployment Platform:** Streamlit Community Cloud
+
+**Inference Environment:** CPU-based cloud execution
+
+**Framework:** Streamlit
+
 ## Dashboard Preview
 
 The Streamlit dashboard integrates the main project components into a user-friendly interface.
@@ -247,9 +267,38 @@ Sprint 2 AquaTriage AI/
 ├── Documents/
 │   └── AquaTriage_AI_Presentation.pdf
 │
+├── .gitignore
+├── .gitattributes
 ├── requirements.txt
 └── README.md
 ```
+
+## Repository Branches
+
+This repository contains two branches maintained for project development and deployment.
+
+### Main Branch (`main`)
+
+The `main` branch contains the complete AquaTriage AI project, including:
+
+- Full annotated image dataset.
+- Jupyter Notebook and model training workflow.
+- YOLOv8n trained model weights.
+- Traditional Machine Learning models.
+- NLP reference documents and saved artifacts.
+- Streamlit dashboard source code.
+- Evaluation results and project documentation.
+
+### Deployment Branch (`streamlit-deploy`)
+
+The `streamlit-deploy` branch contains the deployment-ready version of the application.
+
+- Excludes the original training dataset to reduce repository size.
+- Includes trained model weights and NLP artifacts required for inference.
+- Uses CPU-only PyTorch for cloud execution.
+- Includes additional Linux system dependencies required for Streamlit Community Cloud.
+
+The `main` branch preserves the complete development and training implementation, while the `streamlit-deploy` branch is maintained for cloud deployment.
 
 ## Installation and Execution
 
@@ -270,7 +319,9 @@ Install the project dependencies from the root directory:
 python -m pip install -r requirements.txt
 ```
 
-The training environment used PyTorch with CUDA 12.6. GPU acceleration requires a compatible NVIDIA GPU and driver.
+The `main` branch uses PyTorch 2.6.0 with CUDA 12.6 for local model training on compatible NVIDIA GPUs.
+
+The `streamlit-deploy` branch uses CPU-only PyTorch for Streamlit Community Cloud deployment and inference. GPU acceleration is not required for the deployed application.
 
 ### 3. Run the Streamlit Dashboard
 
